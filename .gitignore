@@ -1,0 +1,16 @@
+.classpath
+.project
+.settings/
+.idea/
+target/
+/log/
+/logs/
+dbdump/
+/rule/
+*.iml
+config/tableDumpTaskInfos.json
+config/dumptask
+dumptask
+objectinfo
+*/metaexample.rar
+dumperut/log/
