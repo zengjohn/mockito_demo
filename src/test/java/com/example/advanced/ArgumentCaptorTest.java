@@ -72,7 +72,7 @@ public class ArgumentCaptorTest {
         assertThat(capturedUser.getUsername()).isEqualTo("张三");
         assertThat(capturedUser.getEmail()).isEqualTo("zhangsan@example.com");
         assertThat(capturedUser.getPassword()).isEqualTo("HASH_123456"); // 验证密码被加密
-        assertThat(capturedUser.isActive()).isTrue();
+        assertThat(capturedUser.getActive()).isTrue();
     }
 
     @Test

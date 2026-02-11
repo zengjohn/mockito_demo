@@ -4,7 +4,9 @@ import com.example.notification.NotificationService;
 import com.example.payment.PaymentResult;
 import com.example.payment.PaymentService;
 import lombok.RequiredArgsConstructor;
+import org.springframework.stereotype.Service;
 
+@Service
 @RequiredArgsConstructor
 public class UserService {
     private final UserRepository userRepository;
